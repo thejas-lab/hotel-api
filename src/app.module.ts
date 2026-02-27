@@ -6,11 +6,11 @@ import { HotelsModule } from './hotels/hotels.module';
   imports: [
     TypeOrmModule.forRoot({
       type: 'postgres',
-      host: 'localhost',
+      host: 'dpg-d6gosnd6ubrc73dnjn3g-a',
       port: 5432,
-      username: 'postgres',
-      password: 'postgres',
-      database: 'hotel_db',
+      username: 'hotel_api_xpek_user',
+      password: 'pq2WsjqFNmWs3NOrbioChjfcUGlfeVYz',
+      database: 'hotel_api_xpek',
       autoLoadEntities: true,
       synchronize: true,
     }),
